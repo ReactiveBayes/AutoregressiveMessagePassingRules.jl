@@ -38,3 +38,16 @@ import Pkg; Pkg.add("AutoregressiveMessagePassingRules")
   must be selected by some test. `make test test_args="name:rules"` selects items by tag, by
   name or by file; `make help` lists the other targets.
 - Julia 1.10 or later. MIT licence.
+
+## Credits
+
+The `AR` node builds on Albert Podusenko's ([@albertpod](https://github.com/albertpod)) variational
+message passing for autoregressive models [1], first implemented in ReactiveMP in
+[ReactiveMP.jl#7](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/7). `ConjugateAR` is by P.
+Verleijsdonk ([@RetrospectiveRotations](https://github.com/RetrospectiveRotations)), first
+implemented in ReactiveMP in
+[ReactiveMP.jl#612](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/612).
+
+1. A. Podusenko, W. M. Kouw and B. de Vries, "Message passing-based inference for time-varying
+   autoregressive models," Entropy 23(6):683, 2021.
+   [doi:10.3390/e23060683](https://doi.org/10.3390/e23060683)

@@ -46,3 +46,16 @@ julia> mean_var(getresult(result)) .≈ (0.5, 1.5)
 - [AR](@ref ar-node): the node with the coefficients and the precision on edges of their own,
   its algorithm [`ARVMP`](@ref) and the two modes [`ARsafe`](@ref) and [`ARunsafe`](@ref);
 - [ConjugateAR](@ref conjugate-ar-node): the node with them joint on one normal-gamma edge.
+
+## Credits
+
+The `AR` node builds on Albert Podusenko's ([@albertpod](https://github.com/albertpod)) variational
+message passing for autoregressive models [1], first implemented in ReactiveMP in
+[ReactiveMP.jl#7](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/7). `ConjugateAR` is by P.
+Verleijsdonk ([@RetrospectiveRotations](https://github.com/RetrospectiveRotations)), first
+implemented in ReactiveMP in
+[ReactiveMP.jl#612](https://github.com/ReactiveBayes/ReactiveMP.jl/pull/612).
+
+1. A. Podusenko, W. M. Kouw and B. de Vries, "Message passing-based inference for time-varying
+   autoregressive models," Entropy 23(6):683, 2021.
+   [doi:10.3390/e23060683](https://doi.org/10.3390/e23060683)
